@@ -1,7 +1,8 @@
 # netlynktech
 
-## Intake form email delivery
+Landing page for **Netlynk Technologies Inc.** (`netlynktech.com`), positioned around the fixed-scope **Automated AI Intake & HubSpot Routing Engine**.
 
-The intake form sends submissions directly to `imran@netlynktech.com` through FormSubmit using a standard browser form POST. This avoids browser CORS restrictions; visitors do not need to open an email app or copy a dispatch packet. After a successful submission, FormSubmit redirects back to the site and displays the confirmation.
+## Configuration
 
-Before going live, submit a test inquiry and approve the activation email FormSubmit sends to the recipient address. FormSubmit cannot deliver inquiries until the mailbox owner verifies the address. Form data is processed by FormSubmit; review its privacy terms before using this integration.
+1. **Make.com Webhook (`index.html`)**: Update the `MAKE_WEBHOOK_URL` constant at the top of the inline `<script>` in `index.html` with your production Make.com webhook URL.
+2. **Loom Walkthrough Embed (`index.html`)**: Replace the placeholder inside `#walkthrough-video-container` with your Loom `<iframe>` embed.

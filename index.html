@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0f19">
-  <meta name="description" content="Netlynk Technologies designs and deploys B2B RevOps architecture, workflow automation, enterprise IT consulting, and hardware procurement from Calgary, Alberta.">
-  <title>Netlynk Technologies | RevOps Architecture &amp; Automation</title>
+  <meta name="description" content="Netlynk Technologies deploys a fixed-scope Automated AI Intake &amp; HubSpot Routing Engine in 10 business days—turning inbound web leads into qualified, enriched, owner-assigned HubSpot deals in under 60 seconds.">
+  <title>Netlynk Technologies | Automated AI Intake &amp; HubSpot Routing Engine</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -60,16 +60,6 @@
       background-image: linear-gradient(rgb(148 163 184 / 4%) 1px, transparent 1px), linear-gradient(90deg, rgb(148 163 184 / 4%) 1px, transparent 1px);
       background-size: 28px 28px;
     }
-    .architecture-step:not(:last-child)::after {
-      position: absolute;
-      top: calc(100% + 1px);
-      left: 19px;
-      height: 15px;
-      border-left: 1px dashed rgb(96 165 250 / 42%);
-      content: "";
-    }
-    .architecture-step:not(:last-child) { margin-bottom: 15px; }
-    .architecture-step:last-child { margin-bottom: 0; }
     .plan-card { box-shadow: 0 16px 50px rgb(0 0 0 / 15%); }
     .field-control {
       width: 100%;
@@ -90,7 +80,7 @@
 </head>
 <body class="bg-midnight font-sans text-slate-200 antialiased">
   <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#0b0f19]/85 backdrop-blur-xl">
-    <div class="mx-auto flex min-h-[72px] max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
+    <div class="mx-auto flex min-h-[72px] max-w-7xl items-center justify-between gap-2 px-4 sm:gap-5 sm:px-8">
       <a class="flex shrink-0 items-center gap-3" href="#" aria-label="Netlynk Technologies home">
         <span class="relative grid h-9 w-9 place-items-center rounded-xl border border-blue-400/30 bg-blue-500/10 text-blue-300">
           <i data-lucide="network" class="h-[19px] w-[19px]" aria-hidden="true"></i>
@@ -102,16 +92,16 @@
       </a>
 
       <nav id="primary-navigation" class="absolute inset-x-0 top-[71px] hidden border-b border-slate-800 bg-[#0b0f19] px-5 pb-5 pt-2 md:static md:flex md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0" aria-label="Main navigation">
-        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#solutions">Solutions</a>
-        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#process">How We Work</a>
-        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#models">Engagement Models</a>
-        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="hardware.html">Hardware Procurement</a>
+        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#deliverables">Deliverables</a>
+        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#scope">Scope</a>
+        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#pricing">Pricing</a>
+        <a class="block py-3 text-sm text-slate-400 transition hover:text-white md:py-2" href="#faq">FAQ</a>
       </nav>
 
-      <div class="flex shrink-0 items-center gap-3">
-        <a class="inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-2.5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500 sm:gap-2 sm:px-4 sm:text-sm" href="#contact">
-          <span class="sm:hidden">Book Audit</span>
-          <span class="hidden sm:inline">Book Architecture Audit</span>
+      <div class="flex shrink-0 items-center gap-2 sm:gap-3">
+        <a class="inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-2.5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500 sm:gap-2 sm:px-4 sm:text-sm" href="#walkthrough-form">
+          <span class="sm:hidden">Book Walkthrough</span>
+          <span class="hidden sm:inline">Book Architecture Walkthrough</span>
           <i data-lucide="arrow-up-right" class="h-4 w-4" aria-hidden="true"></i>
         </a>
         <button class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-800 text-slate-300 md:hidden" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
@@ -122,271 +112,488 @@
   </header>
 
   <main>
+    <!-- 1. HERO SECTION -->
     <section class="hero-glow relative overflow-hidden">
-      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-24 lg:grid-cols-[1.03fr_.97fr] lg:gap-12 lg:py-28">
-        <div class="relative z-10">
+      <div class="mx-auto max-w-5xl px-5 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-24 lg:py-28">
+        <div class="relative z-10 text-center">
           <p class="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/[.07] px-3.5 py-2 font-mono text-[10px] leading-relaxed tracking-[.11em] text-blue-200 sm:text-[11px]">
-            <span class="h-1.5 w-1.5 rounded-full bg-blue-400 shadow-[0_0_12px_#60a5fa]"></span>
-            CALGARY, AB <span class="text-blue-500">•</span> B2B REVOPS &amp; SYSTEMS ARCHITECTURE
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400 shadow-[0_0_12px_#60a5fa]"></span>
+            10-Business-Day Fixed-Scope Deployment &bull; Built for HubSpot Teams
           </p>
-          <h1 class="max-w-3xl text-[2.8rem] font-semibold leading-[1.06] tracking-[-.065em] text-white sm:text-6xl lg:text-[4.1rem]">
-            The RevOps &amp; Automation Backbone That Makes Pipeline <span class="bg-gradient-to-r from-blue-300 to-cyan-200 bg-clip-text text-transparent">Predictable.</span>
+          <h1 class="mx-auto max-w-4xl text-[2.25rem] font-semibold leading-[1.08] tracking-[-.045em] text-white sm:text-5xl lg:text-[3.75rem]">
+            Turn Inbound Web Leads Into Qualified, Enriched, Owner-Assigned HubSpot Deals in <span class="bg-gradient-to-r from-blue-300 to-cyan-200 bg-clip-text text-transparent">Under 60 Seconds.</span>
           </h1>
-          <p class="mt-7 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg sm:leading-8">
-            We design, code, and deploy custom CRM architectures, multi-system API integrations, and automated outbound engines—turning manual operational bottlenecks into scalable infrastructure you own.
+          <p class="mx-auto mt-7 max-w-3xl text-base leading-7 text-slate-400 sm:text-lg sm:leading-8">
+            Stop losing $25,000+ engagements to slow manual triage, unenriched form fills, and inbox bottlenecks. Netlynk Technologies deploys a fixed-scope Automated AI Intake &amp; HubSpot Routing Engine directly into your existing tech stack in 10 business days—with zero-data-loss architecture and zero ongoing agency bloat.
           </p>
-          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 text-sm font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500" href="#contact">
-              Request an Architecture Audit
+          <div class="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+            <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-6 text-sm font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500" href="#walkthrough-form">
+              Book a 20-Minute Architecture Walkthrough
               <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
             </a>
-            <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-900/40 px-5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/70" href="#solutions">
-              Explore Systems
+            <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-900/40 px-6 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/70" href="#deliverables">
+              See What We Deploy
               <i data-lucide="move-down" class="h-4 w-4" aria-hidden="true"></i>
             </a>
           </div>
-          <ul class="mt-10 grid gap-4 border-t border-slate-800 pt-6 sm:grid-cols-3 sm:gap-5" aria-label="Engagement highlights">
-            <li><span class="block text-xl font-semibold tracking-tight text-white">80%+</span><span class="mt-1 block text-xs leading-5 text-slate-500">Manual Work Eliminated</span></li>
-            <li><span class="block text-xl font-semibold tracking-tight text-white">14–30 Days</span><span class="mt-1 block text-xs leading-5 text-slate-500">Sprint Delivery</span></li>
-            <li><span class="block text-xl font-semibold tracking-tight text-white">100%</span><span class="mt-1 block text-xs leading-5 text-slate-500">Client-Owned Code &amp; Blueprints</span></li>
-          </ul>
         </div>
 
-        <aside class="relative mx-auto w-full max-w-[610px]" aria-label="Live pipeline architecture example">
-          <div class="absolute -inset-5 rounded-[2rem] bg-blue-600/10 blur-3xl"></div>
-          <div class="blueprint-grid relative overflow-hidden rounded-2xl border border-slate-700/80 bg-[#0d1422]/95 p-5 shadow-2xl shadow-black/40 sm:p-7">
-            <div class="mb-6 flex items-start justify-between gap-4 border-b border-slate-800 pb-5">
-              <div>
-                <p class="font-mono text-[10px] tracking-[.13em] text-blue-300">LIVE PIPELINE ARCHITECTURE v2.4</p>
-                <h2 class="mt-2 text-sm font-semibold text-white">Revenue systems map</h2>
-              </div>
-              <span class="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/20 bg-emerald-500/[.08] px-2 py-1 font-mono text-[9px] text-emerald-300">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> SYSTEMS ONLINE
+        <!-- Video Walkthrough Container -->
+        <div class="relative mx-auto mt-14 max-w-4xl">
+          <div class="absolute -inset-4 rounded-[2rem] bg-blue-600/10 blur-3xl" aria-hidden="true"></div>
+          <div class="relative overflow-hidden rounded-2xl border border-slate-700/80 bg-[#0d1422]/95 p-3 shadow-2xl shadow-black/50 sm:p-4">
+            <div class="mb-3 flex flex-wrap items-center justify-between gap-2 px-1">
+              <span class="font-mono text-[11px] tracking-[.06em] text-blue-200">
+                3-Minute Live Architecture Walkthrough (Webhook &rarr; AI Qualification &rarr; HubSpot CRM &rarr; Slack SLA Alert)
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/20 bg-emerald-500/[.08] px-2 py-0.5 font-mono text-[10px] text-emerald-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> PRODUCTION BLUEPRINT
               </span>
             </div>
-            <div class="relative pl-1">
-              <article class="architecture-step relative flex items-center gap-3 rounded-xl border border-slate-700/70 bg-slate-900/90 p-3.5 sm:gap-4 sm:p-4">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-violet-500/10 text-violet-300"><i data-lucide="send" class="h-[18px] w-[18px]" aria-hidden="true"></i></span>
-                <div class="min-w-0 flex-1"><h3 class="text-xs font-semibold text-slate-100 sm:text-sm">Outbound &amp; Enrichment</h3><p class="mt-1 text-[10px] leading-4 text-slate-500 sm:text-xs">Smartlead + Apollo/Clay Webhook</p></div>
-                <span class="font-mono text-[9px] text-slate-600">01</span>
-              </article>
-              <article class="architecture-step relative flex items-center gap-3 rounded-xl border border-slate-700/70 bg-slate-900/90 p-3.5 sm:gap-4 sm:p-4">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-blue-500/10 text-blue-300"><i data-lucide="workflow" class="h-[18px] w-[18px]" aria-hidden="true"></i></span>
-                <div class="min-w-0 flex-1"><h3 class="text-xs font-semibold text-slate-100 sm:text-sm">Orchestration Layer</h3><p class="mt-1 text-[10px] leading-4 text-slate-500 sm:text-xs">Make.com + Custom JSON/REST API Router</p></div>
-                <span class="font-mono text-[9px] text-slate-600">02</span>
-              </article>
-              <article class="architecture-step relative flex items-center gap-3 rounded-xl border border-blue-500/40 bg-blue-500/[.07] p-3.5 shadow-[0_0_28px_rgb(37_99_235_/_8%)] sm:gap-4 sm:p-4">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-blue-500/15 text-blue-300"><i data-lucide="database" class="h-[18px] w-[18px]" aria-hidden="true"></i></span>
-                <div class="min-w-0 flex-1"><h3 class="text-xs font-semibold text-white sm:text-sm">System of Record</h3><p class="mt-1 text-[10px] leading-4 text-slate-400 sm:text-xs">HubSpot CRM Automated Deal &amp; Attribution Sync</p></div>
-                <span class="font-mono text-[9px] text-blue-300">03</span>
-              </article>
-              <article class="architecture-step relative flex items-center gap-3 rounded-xl border border-slate-700/70 bg-slate-900/90 p-3.5 sm:gap-4 sm:p-4">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-amber-500/10 text-amber-300"><i data-lucide="radio" class="h-[18px] w-[18px]" aria-hidden="true"></i></span>
-                <div class="min-w-0 flex-1"><h3 class="text-xs font-semibold text-slate-100 sm:text-sm">Executive Alerting</h3><p class="mt-1 text-[10px] leading-4 text-slate-500 sm:text-xs">Instant Slack Deal Room + Automated Billing</p></div>
-                <span class="font-mono text-[9px] text-slate-600">04</span>
-              </article>
-            </div>
-            <div class="mt-6 flex items-center justify-between border-t border-slate-800 pt-4 font-mono text-[9px] text-slate-500 sm:text-[10px]">
-              <span>EVENT-DRIVEN • ERROR-HANDLED • DOCUMENTED</span><span class="text-blue-300">NETLYNK / REVOPS</span>
+
+            <!--
+              SWAP IN YOUR LOOM EMBED BELOW:
+              Replace the placeholder div inside .aspect-video with your Loom iframe, e.g.:
+              <iframe
+                src="https://www.loom.com/embed/YOUR_LOOM_VIDEO_ID"
+                title="3-Minute Live Architecture Walkthrough"
+                frameborder="0"
+                webkitallowfullscreen
+                mozallowfullscreen
+                allowfullscreen
+                class="h-full w-full"
+              ></iframe>
+            -->
+            <div id="walkthrough-video-container" class="blueprint-grid relative aspect-video w-full overflow-hidden rounded-xl border border-slate-800 bg-slate-950/90">
+              <div class="flex h-full w-full flex-col items-center justify-center px-6 text-center">
+                <div class="mb-4 grid h-16 w-16 place-items-center rounded-full border border-blue-400/30 bg-blue-600/20 text-blue-300 shadow-[0_0_30px_rgb(37_99_235_/_25%)]">
+                  <i data-lucide="play" class="ml-0.5 h-7 w-7" aria-hidden="true"></i>
+                </div>
+                <p class="max-w-lg text-sm font-semibold text-white sm:text-base">
+                  3-Minute Live Architecture Walkthrough
+                </p>
+                <p class="mt-1.5 font-mono text-[11px] text-slate-400 sm:text-xs">
+                  Webhook &rarr; AI Qualification &rarr; HubSpot CRM &rarr; Slack SLA Alert
+                </p>
+                <p class="mt-4 rounded-md border border-slate-800 bg-slate-900/80 px-3 py-1.5 font-mono text-[10px] text-slate-500">
+                  Loom Embed Ready &bull; Drop your Loom iframe into #walkthrough-video-container
+                </p>
+              </div>
             </div>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="border-y border-slate-800/80 bg-slate-950/30" aria-label="Technology stack">
-      <div class="mx-auto max-w-7xl px-5 py-8 sm:px-8">
-        <p class="mb-5 text-center font-mono text-[10px] tracking-[.16em] text-slate-500 sm:text-left">ENGINEERED ACROSS MODERN ENTERPRISE STACKS</p>
-        <ul class="flex flex-wrap items-center justify-center gap-2.5 sm:justify-start">
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">HubSpot CRM</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Make.com</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">REST APIs &amp; Webhooks</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Smartlead</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Apollo &amp; Clay</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Python / Node.js</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Stripe Billing Sync</li>
-          <li class="rounded-md border border-slate-800 bg-slate-900/60 px-3 py-2 text-xs font-medium text-slate-300">Cloud &amp; Network Infrastructure</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section-anchor px-5 py-20 sm:px-8 sm:py-28" id="solutions">
+    <!-- 2. WHAT WE DEPLOY (#deliverables — 6-Card Grid) -->
+    <section class="section-anchor border-t border-slate-800/80 px-5 py-20 sm:px-8 sm:py-28" id="deliverables">
       <div class="mx-auto max-w-7xl">
-        <div class="mb-12 max-w-2xl sm:mb-14">
-          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">WHAT WE ENGINEER</p>
-          <h2 class="text-3xl font-semibold tracking-[-.055em] text-white sm:text-5xl">We Build Working Systems, Not Slide Decks.</h2>
-          <p class="mt-5 max-w-xl leading-7 text-slate-400">From your first prospect touch to the systems that fulfill and bill, we make the operational backbone work as one.</p>
+        <div class="mb-12 max-w-3xl sm:mb-14">
+          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">FIXED-SCOPE DELIVERABLES</p>
+          <h2 class="text-3xl font-semibold tracking-[-.045em] text-white sm:text-5xl">What We Deploy (Fixed-Scope Deliverables)</h2>
+          <p class="mt-5 text-base leading-7 text-slate-400 sm:text-lg">
+            Every deployment is engineered on our battle-tested, enterprise-grade blueprint—customized to your firm's qualification criteria, service lines, and routing rules:
+          </p>
         </div>
-        <div class="grid gap-4 lg:grid-cols-3">
+
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Card 1 -->
           <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
-            <span class="grid h-11 w-11 place-items-center rounded-xl border border-violet-400/15 bg-violet-500/10 text-violet-300"><i data-lucide="target" class="h-5 w-5" aria-hidden="true"></i></span>
-            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">B2B Outbound &amp; RevOps Engines</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">Turnkey lead-generation infrastructure and CRM hygiene. We configure multi-domain deliverability, automated prospect enrichment, and bi-directional HubSpot pipelines that track every dollar from cold touch to closed-won.</p>
-            <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm text-slate-300">
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Automated Outbound Infrastructure</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>HubSpot Pipeline Architecture</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Lead Scoring &amp; Attribution</li>
-            </ul>
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-blue-300">
+              <i data-lucide="webhook" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Sub-60-Second Webhook Ingestion &amp; Deduplication</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Instant capture from Webflow, WordPress, Typeform, or HubSpot Forms with automated SHA-256 duplicate-submission protection.
+            </p>
           </article>
+
+          <!-- Card 2 -->
           <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
-            <span class="grid h-11 w-11 place-items-center rounded-xl border border-blue-400/15 bg-blue-500/10 text-blue-300"><i data-lucide="workflow" class="h-5 w-5" aria-hidden="true"></i></span>
-            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Custom Workflow &amp; API Automation</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">Eliminate manual CSV uploads and disconnected software silos. We engineer error-handled Make.com scenarios and custom REST API webhooks connecting your CRM, ERP, billing, and internal fulfillment tools.</p>
-            <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm text-slate-300">
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Multi-App Make.com Blueprints</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Stripe/ERP-to-CRM Syncs</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Automated Slack &amp; Portal Onboarding</li>
-            </ul>
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-cyan-400/20 bg-cyan-500/10 text-cyan-300">
+              <i data-lucide="building-2" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Real-Time Firmographic Enrichment (Apollo.io)</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Automatically appends verified job titles, company headcount, industry, and corporate domain data before a rep ever opens the record.
+            </p>
           </article>
+
+          <!-- Card 3 -->
           <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
-            <span class="grid h-11 w-11 place-items-center rounded-xl border border-cyan-400/15 bg-cyan-500/10 text-cyan-300"><i data-lucide="server-cog" class="h-5 w-5" aria-hidden="true"></i></span>
-            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Enterprise IT &amp; Infrastructure Advisory</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">Fractional architecture oversight for scaling organizations. From secure network topology and cloud migrations to authorized tier-1 hardware lifecycle management under a single technical partner.</p>
-            <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm text-slate-300">
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Network &amp; Cloud Architecture</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Managed Infrastructure AMCs</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><a class="underline decoration-slate-600 underline-offset-4 transition hover:text-blue-300" href="hardware.html">Turnkey Hardware Supply</a></li>
-            </ul>
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-violet-400/20 bg-violet-500/10 text-violet-300">
+              <i data-lucide="cpu" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Deterministic AI Qualification &amp; Conflict Screening</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Custom-calibrated LLM scoring (0–100), urgency tiering (CRITICAL to LOW), spam/out-of-jurisdiction filtering, adverse-party extraction, and a crisp 2-sentence executive brief written directly to the Deal record.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-blue-300">
+              <i data-lucide="database" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Clean HubSpot CRM Sync &amp; v4 Associations</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Atomic Contact and Company upserts (using custom domain deduplication keys so your CRM stays spotless), Deal creation, and properly labeled v4 associations.
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-amber-400/20 bg-amber-500/10 text-amber-300">
+              <i data-lucide="bell-ring" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Instant Slack / Microsoft Teams SLA Alerts</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Rich, actionable lead cards routed straight to the right partner, AE, or territory channel—complete with a 1-click deep link into the HubSpot Deal.
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="rounded-2xl border border-slate-800 bg-surface p-6 transition hover:border-slate-700 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl border border-emerald-400/20 bg-emerald-500/10 text-emerald-300">
+              <i data-lucide="shield-check" class="h-5 w-5" aria-hidden="true"></i>
+            </span>
+            <h3 class="mt-6 text-lg font-semibold tracking-tight text-white">Zero-Data-Loss Resilience Architecture</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Built-in automatic retry queues (Break directives), AI-timeout fallback routing, and dead-letter monitoring so an API hiccup never costs you a high-value client.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-anchor border-y border-slate-800/70 bg-slate-950/30 px-5 py-20 sm:px-8 sm:py-24" id="process">
+    <!-- 3. STRICT SCOPE BOUNDARIES (#scope — Side-by-Side Comparison Table) -->
+    <section class="section-anchor border-y border-slate-800/80 bg-slate-950/35 px-5 py-20 sm:px-8 sm:py-28" id="scope">
       <div class="mx-auto max-w-7xl">
-        <div class="mb-12 max-w-2xl">
-          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">HOW WE WORK</p>
-          <h2 class="text-3xl font-semibold tracking-[-.055em] text-white sm:text-4xl">Architecture first. Outcomes always.</h2>
+        <div class="mb-12 max-w-3xl sm:mb-14">
+          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">SCOPE GUARDRAILS</p>
+          <h2 class="text-3xl font-semibold tracking-[-.045em] text-white sm:text-5xl">Strict Scope Boundaries (Why We Deliver in 2 Weeks)</h2>
+          <p class="mt-5 text-base leading-7 text-slate-400 sm:text-lg">
+            To guarantee a fixed price, predictable 10-day timeline, and senior engineering execution, this engagement is strictly focused on inbound capture-to-CRM routing.
+          </p>
         </div>
-        <div class="grid gap-8 md:grid-cols-3 md:gap-10">
-          <article class="border-t border-slate-700 pt-5">
-            <span class="font-mono text-xs text-blue-300">01 / DISCOVER</span>
-            <h3 class="mt-6 text-lg font-semibold text-white">Map the reality</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">We audit your workflows, data, and tools to pinpoint operational friction and the highest-impact opportunities.</p>
-          </article>
-          <article class="border-t border-slate-700 pt-5">
-            <span class="font-mono text-xs text-blue-300">02 / ENGINEER</span>
-            <h3 class="mt-6 text-lg font-semibold text-white">Build for your team</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">We deliver a tested, documented architecture with clear ownership, deliberate error handling, and maintainable handoffs.</p>
-          </article>
-          <article class="border-t border-slate-700 pt-5">
-            <span class="font-mono text-xs text-blue-300">03 / ENABLE</span>
-            <h3 class="mt-6 text-lg font-semibold text-white">Launch with confidence</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-400">Your team gets working systems, practical training, and an implementation roadmap—not a dependency on us to operate them.</p>
-          </article>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Column 1: Included in Fixed Scope -->
+          <div class="rounded-2xl border border-emerald-500/30 bg-surface p-6 sm:p-8">
+            <div class="mb-6 flex items-center gap-3 border-b border-slate-800 pb-5">
+              <span class="grid h-9 w-9 place-items-center rounded-lg border border-emerald-500/30 bg-emerald-500/10 text-emerald-400">
+                <i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i>
+              </span>
+              <h3 class="text-lg font-semibold text-white sm:text-xl">Included in Fixed Scope</h3>
+            </div>
+            <ul class="space-y-4 text-sm leading-6 text-slate-200">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                <span>Custom HubSpot <code class="rounded bg-slate-800/90 px-1.5 py-0.5 font-mono text-xs text-blue-200">netlynk_ai_intake</code> properties &amp; v4 associations</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                <span>Up to 3 inbound webform/webhook sources connected</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                <span>AI qualification prompt, scoring rubric &amp; JSON schema calibration</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                <span>Apollo.io enrichment + Slack/Teams SLA notification cards</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true"></i>
+                <span>7-point staging QA, live cutover &amp; team handoff playbook</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Explicitly Out of Scope -->
+          <div class="rounded-2xl border border-slate-800 bg-surface/70 p-6 sm:p-8">
+            <div class="mb-6 flex items-center gap-3 border-b border-slate-800 pb-5">
+              <span class="grid h-9 w-9 place-items-center rounded-lg border border-slate-700 bg-slate-800/70 text-slate-400">
+                <i data-lucide="x-circle" class="h-5 w-5" aria-hidden="true"></i>
+              </span>
+              <h3 class="text-lg font-semibold text-slate-200 sm:text-xl">Explicitly Out of Scope</h3>
+            </div>
+            <ul class="space-y-4 text-sm leading-6 text-slate-400">
+              <li class="flex items-start gap-3">
+                <i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true"></i>
+                <span>General HubSpot CRM administration, data cleanup, or legacy migrations</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true"></i>
+                <span>Outbound cold email sequences, ad management, or SEO/content marketing</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true"></i>
+                <span>Custom webform UI redesigns or front-end website development</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true"></i>
+                <span>Complex multi-object ERP/billing integrations or custom HubSpot UI extensions</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true"></i>
+                <span>Ongoing copywriting or sales coaching</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section-anchor px-5 py-20 sm:px-8 sm:py-28" id="models">
+    <!-- 4. TRANSPARENT FIXED-SCOPE PRICING (#pricing — 3 Cards + Monthly Add-On Banner) -->
+    <section class="section-anchor px-5 py-20 sm:px-8 sm:py-28" id="pricing">
       <div class="mx-auto max-w-7xl">
-        <div class="mb-12 max-w-2xl sm:mb-14">
-          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">ENGAGEMENT MODELS</p>
-          <h2 class="text-3xl font-semibold tracking-[-.055em] text-white sm:text-5xl">Predictable Scope. Transparent Execution.</h2>
+        <div class="mb-12 max-w-3xl sm:mb-14">
+          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">FIXED-SCOPE PACKAGES</p>
+          <h2 class="text-3xl font-semibold tracking-[-.045em] text-white sm:text-5xl">Transparent Fixed-Scope Pricing</h2>
+          <p class="mt-5 text-base leading-7 text-slate-400 sm:text-lg">
+            All builds are 100% owned by your company upon handoff. Client provides their own Make.com, HubSpot, OpenAI/Anthropic, and Apollo.io accounts so you retain full ownership of your data and pay zero markup on API usage.
+          </p>
         </div>
+
         <div class="grid items-stretch gap-5 lg:grid-cols-3">
+          <!-- Tier 1 -->
           <article class="plan-card flex flex-col rounded-2xl border border-slate-800 bg-surface p-6 sm:p-7">
-            <div class="font-mono text-[10px] tracking-[.13em] text-slate-400">7–10 DAY SPRINT</div>
-            <h3 class="mt-5 text-xl font-semibold leading-snug text-white">Diagnostic &amp; Architecture Blueprint</h3>
-            <p class="mt-4 text-sm leading-6 text-slate-400">Full audit of your current CRM data hygiene, workflow bottlenecks, and infrastructure gaps. Delivered with a complete system schematic and implementation roadmap.</p>
+            <div class="font-mono text-[10px] tracking-[.13em] text-slate-400">TIER 1 &bull; ONE-TIME</div>
+            <h3 class="mt-4 text-xl font-semibold leading-snug text-white">Core Intake Engine</h3>
+            <p class="mt-3 flex items-baseline gap-2">
+              <span class="text-3xl font-bold tracking-tight text-white">$4,500 CAD</span>
+              <span class="font-mono text-xs text-slate-400">(One-Time)</span>
+            </p>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Best for boutique firms and single-pipeline B2B teams replacing manual form-to-inbox triage.
+            </p>
             <ul class="my-7 flex-1 space-y-3 border-t border-slate-800 pt-6 text-sm text-slate-300">
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Complete CRM &amp; API Audit</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Custom Architecture Diagram</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Fixed-Scope Implementation Plan</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>100% Credited Toward Implementation</li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>10-Business-Day Fixed Delivery</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Up to 2 inbound form sources unified into 1 master pipeline</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>AI qualification scoring, spam filtering &amp; 2-sentence executive summary</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Apollo.io company/contact enrichment</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>HubSpot Contact, Company &amp; Deal sync + v4 associations</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Up to 4 routing rules (by deal size, service line, or territory) + Slack/Teams alerts</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Zero-data-loss retry architecture + 14 days post-launch hypercare</span></li>
             </ul>
-            <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800" href="#contact">Book Diagnostic Call<i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+            <a class="tier-select-btn inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800" href="#walkthrough-form" data-tier="Tier 1: Core Intake Engine ($4,500 CAD)">
+              Select Core Engine
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
           </article>
 
+          <!-- Tier 2 (Most Popular) -->
           <article class="plan-card relative flex flex-col rounded-2xl border border-blue-500/70 bg-gradient-to-b from-blue-950/35 to-surface p-6 shadow-blue-950/20 sm:p-7">
-            <span class="absolute right-5 top-5 rounded-full border border-blue-400/25 bg-blue-500/10 px-2.5 py-1 font-mono text-[9px] tracking-[.08em] text-blue-200 sm:right-6">MOST POPULAR</span>
-            <div class="pr-28 font-mono text-[10px] tracking-[.13em] text-blue-200">14–30 DAY TURNKEY BUILD</div>
-            <h3 class="mt-5 text-xl font-semibold leading-snug text-white">Core Implementation Sprint</h3>
-            <p class="mt-4 text-sm leading-6 text-slate-300/80">End-to-end engineering of your HubSpot pipeline, Make.com automation scenarios, and outbound revenue engine—tested, documented on video, and handed over to your team.</p>
+            <span class="absolute right-5 top-5 rounded-full border border-blue-400/25 bg-blue-500/15 px-2.5 py-1 font-mono text-[9px] tracking-[.08em] text-blue-200 sm:right-6">MOST POPULAR</span>
+            <div class="pr-28 font-mono text-[10px] tracking-[.13em] text-blue-200">TIER 2 &bull; ONE-TIME</div>
+            <h3 class="mt-4 text-xl font-semibold leading-snug text-white">Multi-Line &amp; Conflict-Ready Engine</h3>
+            <p class="mt-3 flex items-baseline gap-2">
+              <span class="text-3xl font-bold tracking-tight text-white">$7,500 CAD</span>
+              <span class="font-mono text-xs text-blue-200/80">(One-Time)</span>
+            </p>
+            <p class="mt-3 text-sm leading-6 text-slate-300/85">
+              Engineered for multi-partner law firms, wealth management practices, and mid-market B2B teams.
+            </p>
             <ul class="my-7 flex-1 space-y-3 border-t border-blue-900/70 pt-6 text-sm text-slate-200">
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i>Custom HubSpot &amp; Pipeline Build</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i>Error-Handled Make.com Webhooks</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i>Outbound Deliverability Setup</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i>Full Video SOP Documentation</li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>10-Business-Day Fixed Delivery</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>Up to 5 inbound form sources across multiple service lines or regional offices</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>Advanced AI Extraction: Adverse-party / conflict watchlist flagging, matter/deal value estimation, and multi-tier urgency SLA timers</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>Custom HubSpot Deal sidebar layout + custom v4 association labels (Primary Intake Applicant, Adverse / Third Party)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>Up to 12 dynamic routing rules + round-robin / escalation fallback logic</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-300" aria-hidden="true"></i><span>Full 7-scenario automated QA sign-off + custom Loom training library for partners &amp; ops</span></li>
             </ul>
-            <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 text-sm font-semibold text-white transition hover:bg-blue-500" href="#contact">Start a Build Sprint<i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+            <a class="tier-select-btn inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 text-sm font-semibold text-white transition hover:bg-blue-500" href="#walkthrough-form" data-tier="Tier 2: Multi-Line & Conflict-Ready ($7,500 CAD)">
+              Select Multi-Line Engine
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
           </article>
 
+          <!-- Tier 3 -->
           <article class="plan-card flex flex-col rounded-2xl border border-slate-800 bg-surface p-6 sm:p-7">
-            <div class="font-mono text-[10px] tracking-[.13em] text-slate-400">ONGOING MONTHLY RETAINER</div>
-            <h3 class="mt-5 text-xl font-semibold leading-snug text-white">Fractional RevOps &amp; Managed AMC</h3>
-            <p class="mt-4 text-sm leading-6 text-slate-400">Your dedicated technical engineering pod on demand. Continuous pipeline optimization, new API workflow builds, inbox deliverability monitoring, and proactive infrastructure maintenance.</p>
+            <div class="font-mono text-[10px] tracking-[.13em] text-slate-400">TIER 3 &bull; FIXED QUOTE</div>
+            <h3 class="mt-4 text-xl font-semibold leading-snug text-white">Enterprise &amp; Custom Object Architecture</h3>
+            <p class="mt-3 flex items-baseline gap-2">
+              <span class="text-3xl font-bold tracking-tight text-white">$11,500+ CAD</span>
+              <span class="font-mono text-xs text-slate-400">(Fixed Quote)</span>
+            </p>
+            <p class="mt-3 text-sm leading-6 text-slate-400">
+              Built for HubSpot Enterprise portals, multi-entity organizations, and regulated intake workflows.
+            </p>
             <ul class="my-7 flex-1 space-y-3 border-t border-slate-800 pt-6 text-sm text-slate-300">
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Dedicated Automation &amp; RevOps Pod</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Continuous Workflow Expansion</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Proactive API &amp; Domain Monitoring</li>
-              <li class="flex gap-2.5"><i data-lucide="check" class="h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i>Priority Architecture Support</li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Dedicated HubSpot Custom Object (Intake Submissions) with two-stage conflict-clearance promotion to Deals</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>HMAC webhook signature verification &amp; PII redaction/compliance logging</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>Multi-region / multi-brand routing matrices + MS Teams Adaptive Cards &amp; custom webhook downstream triggers</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-blue-400" aria-hidden="true"></i><span>30 days priority engineering hypercare</span></li>
             </ul>
-            <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800" href="#contact">Inquire for Retainer<i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+            <a class="tier-select-btn inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800" href="#walkthrough-form" data-tier="Tier 3: Enterprise Architecture ($11,500+ CAD)">
+              Request Enterprise Architecture
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="px-5 pb-20 sm:px-8 sm:pb-28" aria-labelledby="hardware-heading">
-      <div class="mx-auto flex max-w-7xl flex-col gap-7 rounded-2xl border border-slate-800 bg-slate-900/90 p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
-        <div class="max-w-3xl">
-          <p class="mb-3 font-mono text-[10px] tracking-[.15em] text-blue-300">STRATEGIC HARDWARE PROCUREMENT</p>
-          <h2 id="hardware-heading" class="text-2xl font-semibold tracking-[-.04em] text-white sm:text-3xl">Need Authorized Enterprise Hardware Alongside Your Architecture?</h2>
-          <p class="mt-4 max-w-3xl text-sm leading-7 text-slate-400">Through our dedicated distribution partnerships, Netlynk provides turnkey sourcing for enterprise switches, firewalls, optical transceivers, and server infrastructure—strictly aligned with your technical blueprint.</p>
+        <!-- Monthly Add-On Banner -->
+        <div class="mt-8 rounded-2xl border border-slate-800 bg-slate-900/90 p-6 sm:p-8">
+          <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+            <div>
+              <p class="font-mono text-[10px] tracking-[.15em] text-blue-300">POST-LAUNCH RELIABILITY</p>
+              <h3 class="mt-2 text-lg font-semibold text-white sm:text-xl">
+                Optional Add-On: Managed Reliability &amp; Prompt Tuning — $750 CAD / month
+              </h3>
+              <p class="mt-2 max-w-4xl text-sm leading-6 text-slate-400">
+                Continuous 24/7 dead-letter queue monitoring, monthly AI qualification accuracy audits against closed-won deals, and unlimited routing-table/prompt updates as your team scales.
+              </p>
+            </div>
+            <a class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-950/60 px-5 text-sm font-semibold text-white transition hover:border-blue-500/60 hover:bg-slate-800" href="#walkthrough-form">
+              Discuss Add-On
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </a>
+          </div>
         </div>
-        <a class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-950/50 px-5 text-sm font-semibold text-white transition hover:border-blue-500/60 hover:bg-slate-800" href="hardware.html">View Hardware Procurement Portal <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
       </div>
     </section>
 
-    <section class="section-anchor border-t border-slate-800 bg-[#0d1422] px-5 py-20 sm:px-8 sm:py-28" id="contact">
+    <!-- 5. FAQ SECTION (#faq — Expandable Accordion) -->
+    <section class="section-anchor border-t border-slate-800/80 bg-slate-950/35 px-5 py-20 sm:px-8 sm:py-24" id="faq">
+      <div class="mx-auto max-w-4xl">
+        <div class="mb-12">
+          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">FREQUENTLY ASKED QUESTIONS</p>
+          <h2 class="text-3xl font-semibold tracking-[-.045em] text-white sm:text-4xl">Architecture &amp; Ownership Questions</h2>
+        </div>
+
+        <div class="space-y-4" id="faq-accordion">
+          <!-- FAQ 1 -->
+          <div class="rounded-2xl border border-slate-800 bg-surface">
+            <h3>
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 p-6 text-left text-base font-semibold text-white transition hover:text-blue-200 sm:text-lg"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+              >
+                <span>Why don't we just build this inside native HubSpot Workflows?</span>
+                <i data-lucide="chevron-down" class="faq-icon h-5 w-5 shrink-0 rotate-180 text-blue-400 transition-transform duration-200" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel px-6 pb-6 text-sm leading-7 text-slate-400 sm:text-base">
+              Native HubSpot workflows cannot parse unstructured free-text inquiries, extract adverse parties for conflict checks, normalize messy form payloads across non-HubSpot websites, or execute multi-step API retries with dead-letter recovery. Our engine sits cleanly in front of HubSpot so your CRM only receives structured, enriched, sales-ready records.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="rounded-2xl border border-slate-800 bg-surface">
+            <h3>
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 p-6 text-left text-base font-semibold text-white transition hover:text-blue-200 sm:text-lg"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span>What happens if OpenAI, Anthropic, or Apollo goes down?</span>
+                <i data-lucide="chevron-down" class="faq-icon h-5 w-5 shrink-0 text-slate-400 transition-transform duration-200" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel hidden px-6 pb-6 text-sm leading-7 text-slate-400 sm:text-base">
+              Your leads never drop. If Apollo misses a match or times out, the engine seamlessly classifies from the raw submission. If an LLM provider experiences an outage, our deterministic fallback router immediately creates the HubSpot record, flags it for manual triage, and alerts your team in Slack within seconds.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="rounded-2xl border border-slate-800 bg-surface">
+            <h3>
+              <button
+                type="button"
+                class="faq-trigger flex w-full items-center justify-between gap-4 p-6 text-left text-base font-semibold text-white transition hover:text-blue-200 sm:text-lg"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span>Do we get locked into proprietary Netlynk software?</span>
+                <i data-lucide="chevron-down" class="faq-icon h-5 w-5 shrink-0 text-slate-400 transition-transform duration-200" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel hidden px-6 pb-6 text-sm leading-7 text-slate-400 sm:text-base">
+              Never. Everything is deployed inside your own Make.com and HubSpot accounts using clean, documented JSON schemas and standard APIs. Upon Day 10 handoff, you own 100% of the intellectual property and workflows.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LIVE ARCHITECTURE WALKTHROUGH BOOKING FORM (#walkthrough-form) -->
+    <section class="section-anchor border-t border-slate-800 bg-[#0d1422] px-5 py-20 sm:px-8 sm:py-28" id="walkthrough-form">
       <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
         <div class="pt-1">
-          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">LET’S TALK ARCHITECTURE</p>
-          <h2 class="max-w-xl text-3xl font-semibold leading-tight tracking-[-.055em] text-white sm:text-5xl">Ready to automate your operations?</h2>
-          <p class="mt-5 max-w-lg text-base leading-7 text-slate-400">Book a 15-minute diagnostic call or send us your current tech stack challenges.</p>
+          <p class="mb-4 font-mono text-[10px] tracking-[.16em] text-blue-300">LIVE INTAKE PIPELINE</p>
+          <h2 class="max-w-xl text-3xl font-semibold leading-tight tracking-[-.045em] text-white sm:text-5xl">
+            Book a 20-Minute Architecture Walkthrough
+          </h2>
+          <p class="mt-5 max-w-lg text-base leading-7 text-slate-400">
+            Experience our engine live: submitting this form sends your inquiry directly through our production Make.com + HubSpot AI Intake pipeline in under 60 seconds.
+          </p>
           <div class="mt-9 space-y-5 border-t border-slate-800 pt-6">
-            <p class="flex items-center gap-3 text-sm text-slate-300"><i data-lucide="map-pin" class="h-[18px] w-[18px] text-blue-300" aria-hidden="true"></i>Calgary, Alberta, Canada</p>
-            <a class="flex items-center gap-3 text-sm text-slate-300 transition hover:text-white" href="mailto:sales@netlynktech.com"><i data-lucide="mail" class="h-[18px] w-[18px] text-blue-300" aria-hidden="true"></i>sales@netlynktech.com</a>
+            <p class="flex items-center gap-3 text-sm text-slate-300">
+              <i data-lucide="map-pin" class="h-[18px] w-[18px] text-blue-300" aria-hidden="true"></i>
+              Calgary, Alberta, Canada
+            </p>
+            <a class="flex items-center gap-3 text-sm text-slate-300 transition hover:text-white" href="mailto:imran@netlynktech.com">
+              <i data-lucide="mail" class="h-[18px] w-[18px] text-blue-300" aria-hidden="true"></i>
+              imran@netlynktech.com
+            </a>
           </div>
         </div>
 
-        <form class="rounded-2xl border border-slate-800 bg-surface p-5 sm:p-8" id="leadForm">
-          <div class="grid gap-5 sm:grid-cols-2">
-            <div>
-              <label class="mb-2 block text-xs font-medium text-slate-300" for="contact-name">Full Name</label>
-              <input class="field-control text-sm" id="contact-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+        <div>
+          <form class="rounded-2xl border border-slate-800 bg-surface p-5 sm:p-8" id="walkthroughForm">
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-name">Full Name</label>
+                <input class="field-control text-sm" id="walkthrough-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+              </div>
+              <div>
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-email">Work Email</label>
+                <input class="field-control text-sm" id="walkthrough-email" name="email" type="email" autocomplete="email" placeholder="jane@company.com" required>
+              </div>
+              <div>
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-company">Company Name</label>
+                <input class="field-control text-sm" id="walkthrough-company" name="company" type="text" autocomplete="organization" placeholder="Acme Legal LLP" required>
+              </div>
+              <div>
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-phone">Phone <span class="text-slate-500">(Optional)</span></label>
+                <input class="field-control text-sm" id="walkthrough-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 (403) 555-0192">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-tier">Interested Tier</label>
+                <select class="field-control text-sm" id="walkthrough-tier" name="tier" required>
+                  <option value="Tier 1: Core Intake Engine ($4,500 CAD)">Tier 1: Core Intake Engine ($4,500 CAD)</option>
+                  <option value="Tier 2: Multi-Line & Conflict-Ready ($7,500 CAD)" selected>Tier 2: Multi-Line &amp; Conflict-Ready ($7,500 CAD)</option>
+                  <option value="Tier 3: Enterprise Architecture ($11,500+ CAD)">Tier 3: Enterprise Architecture ($11,500+ CAD)</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-xs font-medium text-slate-300" for="walkthrough-message">Current CRM &amp; Inbound Challenge</label>
+                <textarea class="field-control min-h-32 resize-y text-sm" id="walkthrough-message" name="message" placeholder="Tell us about your inbound lead sources, HubSpot setup, and routing or qualification bottlenecks." required></textarea>
+              </div>
+              <div class="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center">
+                <button class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-6 text-sm font-semibold text-white transition hover:bg-blue-500 disabled:cursor-wait disabled:opacity-70" type="submit">
+                  <span>Book 20-Min Walkthrough</span>
+                  <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+                </button>
+                <p class="text-xs leading-5 text-slate-500">Routed live via Make.com &rarr; HubSpot CRM.</p>
+              </div>
             </div>
-            <div>
-              <label class="mb-2 block text-xs font-medium text-slate-300" for="contact-email">Work Email</label>
-              <input class="field-control text-sm" id="contact-email" name="email" type="email" autocomplete="email" placeholder="jane@company.com" required>
-            </div>
-            <div class="sm:col-span-2">
-              <label class="mb-2 block text-xs font-medium text-slate-300" for="contact-company">Company</label>
-              <input class="field-control text-sm" id="contact-company" name="company" type="text" autocomplete="organization" placeholder="Company name">
-            </div>
-            <div class="sm:col-span-2">
-              <label class="mb-2 block text-xs font-medium text-slate-300" for="contact-focus">Primary Focus</label>
-              <select class="field-control text-sm" id="contact-focus" name="service" required>
-                <option value="" selected disabled>Select your primary focus</option>
-                <option>RevOps &amp; HubSpot Architecture</option>
-                <option>Make.com &amp; Custom API Automation</option>
-                <option>Outbound Pipeline Setup</option>
-                <option>IT Infrastructure &amp; Hardware Procurement</option>
-              </select>
-            </div>
-            <div class="sm:col-span-2">
-              <label class="mb-2 block text-xs font-medium text-slate-300" for="contact-brief">Project Brief</label>
-              <textarea class="field-control min-h-32 resize-y text-sm" id="contact-brief" name="message" placeholder="Tell us about your current systems, bottlenecks, and what you want to improve." required></textarea>
-            </div>
-            <div class="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center">
-              <button class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 text-sm font-semibold text-white transition hover:bg-blue-500 disabled:cursor-wait disabled:opacity-70" type="submit"><span>Request Architecture Review</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
-              <p class="text-xs leading-5 text-slate-500">Your information is used to respond to your inquiry.</p>
-            </div>
+          </form>
+
+          <div class="mt-4 hidden rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-5 text-sm leading-6 text-emerald-200" id="leadSuccess" role="status" aria-live="polite">
+            <p class="font-semibold text-emerald-100">Inquiry Accepted — Routed to Netlynk Engineering in HubSpot</p>
+            <p class="mt-1 text-emerald-200/85">Your submission has entered our live AI Intake &amp; HubSpot Routing Engine. We will reach out shortly with walkthrough times.</p>
           </div>
-        </form>
-        <p class="hidden rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-5 text-sm leading-6 text-emerald-200 lg:col-start-2" id="leadSuccess" role="status" aria-live="polite">Architecture request received. We will be in touch within 24 hours.</p>
-        <p class="hidden rounded-xl border border-rose-500/30 bg-rose-500/10 p-5 text-sm leading-6 text-rose-200 lg:col-start-2" id="leadError" role="alert">We couldn’t send your request. Please try again or email sales@netlynktech.com.</p>
+
+          <div class="mt-4 hidden rounded-xl border border-rose-500/30 bg-rose-500/10 p-5 text-sm leading-6 text-rose-200" id="leadError" role="alert">
+            <p class="font-semibold text-rose-100">We couldn’t reach the intake webhook right now.</p>
+            <p class="mt-1 text-rose-200/85">Please try again or email us directly at <a class="underline decoration-rose-300/60 underline-offset-4 hover:text-white" href="mailto:imran@netlynktech.com">imran@netlynktech.com</a>.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -398,16 +605,20 @@
         <span class="text-sm font-bold tracking-[.11em] text-white">NETLYNK <span class="font-mono text-[9px] font-normal tracking-[.14em] text-slate-500">TECHNOLOGIES</span></span>
       </a>
       <nav class="flex flex-wrap gap-x-6 gap-y-3 text-xs text-slate-400" aria-label="Footer navigation">
-        <a class="transition hover:text-white" href="#solutions">Solutions</a>
-        <a class="transition hover:text-white" href="#models">Engagement Models</a>
-        <a class="transition hover:text-white" href="hardware.html">Hardware Procurement</a>
-        <a class="transition hover:text-white" href="mailto:sales@netlynktech.com">Email Us</a>
+        <a class="transition hover:text-white" href="#deliverables">Deliverables</a>
+        <a class="transition hover:text-white" href="#scope">Scope</a>
+        <a class="transition hover:text-white" href="#pricing">Pricing</a>
+        <a class="transition hover:text-white" href="#faq">FAQ</a>
+        <a class="transition hover:text-white" href="mailto:imran@netlynktech.com">Email Us</a>
       </nav>
-      <p class="max-w-xl text-xs leading-5 text-slate-500">© 2026 Netlynk Technologies Inc. All rights reserved. Headquartered in Calgary, AB, Canada.</p>
+      <p class="max-w-xl text-xs leading-5 text-slate-500">&copy; 2026 Netlynk Technologies Inc. All rights reserved. Headquartered in Calgary, AB, Canada.</p>
     </div>
   </footer>
 
   <script>
+    const MAKE_WEBHOOK_URL = "YOUR_MAKE_WEBHOOK_URL";
+
+    // Mobile navigation toggle
     const menuToggle = document.querySelector('[aria-controls="primary-navigation"]');
     const navigation = document.querySelector('#primary-navigation');
 
@@ -426,23 +637,71 @@
       }
     });
 
-    const leadForm = document.querySelector('#leadForm');
+    // Tier CTA pre-selection
+    const tierSelect = document.querySelector('#walkthrough-tier');
+    document.querySelectorAll('.tier-select-btn').forEach((button) => {
+      button.addEventListener('click', () => {
+        const selectedTier = button.getAttribute('data-tier');
+        if (selectedTier && tierSelect) {
+          tierSelect.value = selectedTier;
+        }
+      });
+    });
+
+    // FAQ Accordion
+    const faqTriggers = document.querySelectorAll('.faq-trigger');
+    faqTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+        const panelId = trigger.getAttribute('aria-controls');
+        const panel = panelId ? document.getElementById(panelId) : null;
+        const icon = trigger.querySelector('.faq-icon');
+
+        trigger.setAttribute('aria-expanded', String(!isExpanded));
+        if (panel) {
+          panel.classList.toggle('hidden', isExpanded);
+        }
+        if (icon) {
+          icon.classList.toggle('rotate-180', !isExpanded);
+          icon.classList.toggle('text-blue-400', !isExpanded);
+          icon.classList.toggle('text-slate-400', isExpanded);
+        }
+      });
+    });
+
+    // Walkthrough Form Submission
+    const walkthroughForm = document.querySelector('#walkthroughForm');
     const leadSuccess = document.querySelector('#leadSuccess');
     const leadError = document.querySelector('#leadError');
 
-    leadForm.addEventListener('submit', async (event) => {
+    walkthroughForm.addEventListener('submit', async (event) => {
       event.preventDefault();
       leadSuccess.classList.add('hidden');
       leadError.classList.add('hidden');
 
-      const submitButton = leadForm.querySelector('button[type="submit"]');
+      const submitButton = walkthroughForm.querySelector('button[type="submit"]');
       const buttonLabel = submitButton.querySelector('span');
       submitButton.disabled = true;
-      buttonLabel.textContent = 'Sending Request…';
+      buttonLabel.textContent = 'Routing to HubSpot…';
 
       try {
-        const payload = Object.fromEntries(new FormData(leadForm).entries());
-        const response = await fetch('https://hook.us2.make.com/qaooigohx0wfbqc9vn2h1qj1lh6qzep0', {
+        const formData = new FormData(walkthroughForm);
+        const name = String(formData.get('name') || '').trim();
+        const email = String(formData.get('email') || '').trim();
+        const company = String(formData.get('company') || '').trim();
+        const phone = String(formData.get('phone') || '').trim();
+        const tier = String(formData.get('tier') || '').trim();
+        const rawMessage = String(formData.get('message') || '').trim();
+
+        const payload = {
+          name,
+          email,
+          company,
+          phone,
+          message: `[Tier: ${tier}] ${rawMessage}`
+        };
+
+        const response = await fetch(MAKE_WEBHOOK_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
@@ -452,18 +711,20 @@
           throw new Error(`Request failed with status ${response.status}`);
         }
 
-        leadForm.reset();
+        walkthroughForm.reset();
         leadSuccess.classList.remove('hidden');
       } catch (error) {
-        console.error('Unable to submit architecture request:', error);
+        console.error('Unable to submit walkthrough request:', error);
         leadError.classList.remove('hidden');
       } finally {
         submitButton.disabled = false;
-        buttonLabel.textContent = 'Request Architecture Review';
+        buttonLabel.textContent = 'Book 20-Min Walkthrough';
       }
     });
 
-    lucide.createIcons();
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
   </script>
 </body>
 </html>
